@@ -1,0 +1,37 @@
+
+> runner@0.0.0 start
+> node scripts/start.js --reset-cache
+
+[33minfo[0m Port 8081 is in use, trying 8082...
+[33minfo[0m Port 8082 is in use, trying 8083...
+[32minfo[0m Starting dev server on available port: 8083
+[33mwarning[0m Your app is configured to look for Metro on port 8081 by default.
+[33mwarning[0m For Android, run: [1madb reverse tcp:8081 tcp:8083[0m
+[33mwarning[0m For iOS, you may need to change the 'Bundle URL' in the developer menu (Shake device -> Change Bundle Location).
+info Welcome to React Native v0.75
+info Starting dev server on port 8083...
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+warning: the transform cache was reset.
+                Welcome to Metro v0.80.12
+              Fast - Scalable - Integrated
+
+
+info React Native v0.85.3 is now available (your project is running on v0.75.4).
+info Changelog: https://github.com/facebook/react-native/releases/tag/v0.85.3
+info Diff: https://react-native-community.github.io/upgrade-helper/?from=0.75.4&to=0.85.3
+info For more info, check out "https://reactnative.dev/docs/upgrading?os=macos".
+info Dev server ready

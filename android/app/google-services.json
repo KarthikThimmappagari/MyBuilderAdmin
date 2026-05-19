@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "926613760996",
+    "project_id": "build-n-craft",
+    "storage_bucket": "build-n-craft.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926613760996:android:435635bc0cf61af686f5f1",
+        "android_client_info": {
+          "package_name": "com.buildncraft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfTpMOgl3J_tMaZaj4XpeSV63OsPHp3Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926613760996:android:381d904bbebf5fcb86f5f1",
+        "android_client_info": {
+          "package_name": "com.wisibles.bncadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfTpMOgl3J_tMaZaj4XpeSV63OsPHp3Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926613760996:android:c8b8d568c9122ae586f5f1",
+        "android_client_info": {
+          "package_name": "com.wisibles.buildncraft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfTpMOgl3J_tMaZaj4XpeSV63OsPHp3Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

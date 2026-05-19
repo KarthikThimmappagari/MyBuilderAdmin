@@ -1,0 +1,19 @@
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+}
+
+plugins {
+    id("com.facebook.react.settings")
+}
+
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    ex.autolinkLibrariesFromCommand()
+}
+
+rootProject.name = 'Runner'
+
+include ':app'
+include ':react-native-stubs'
+project(':react-native-stubs').projectDir = new File(rootDir, 'react-native-stubs')
+
+includeBuild('../node_modules/@react-native/gradle-plugin')
